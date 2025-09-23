@@ -1,0 +1,13 @@
+.country{
+    border: 10px solid saddlebrown;
+    border-radius: 5px;
+   
+}
+.forGrid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+.viseted-card{
+    background-color: rgba(33, 37, 249, 0.943);
+}
