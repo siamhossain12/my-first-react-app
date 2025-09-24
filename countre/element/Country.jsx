@@ -2,9 +2,9 @@ import React, { useState } from 'react';
 import './Country.css'
 
 
-const Country = ({countrys}) => {
+const Country = ({countrys,visitedHendeler}) => {
     const[visited,setVisited] =useState(false)
-    console.log(countrys)
+    
 const clickVisited=()=>{
     if(visited){
         setVisited(false)
@@ -12,6 +12,7 @@ const clickVisited=()=>{
     else{
         setVisited(true)
     }
+    visitedHendeler({countrys})
 }
 
 
